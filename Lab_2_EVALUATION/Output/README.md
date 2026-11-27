@@ -4,7 +4,7 @@
 ![Execution Time](PGC_1_EXECTION_TIME.png)
 
 ### 2. Average Execution Time
-![Average Execution Time](PGC_2_AVG_EXECTION_TIME.png)
+![Average Execution Time](PGC_2_AVG_EXECTION TIME.png)
 
 ### 3. Performance Comparison
 ![Performance Comparison](PGC_3_COMPARION.png)
