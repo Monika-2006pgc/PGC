@@ -1,19 +1,22 @@
-#Output and Graphs 
+# Output and Graphs 
 
 
 ### Softmax comparison
 
-![Softmax comparison](softmax_comparison.png)
+![Softmax comparison](1_softmax_comparison.png)
 
 ### LayerNorm comparison
 
-![LayerNorm comparison](layernorm_comparison.png)
+![LayerNorm comparison](2_layernorm_comparison.png)
 
 ### Warp-level speedup
 
-![Warp-level speedup](warp_speedup.png)
+![Warp-level speedup](3_warp_speedup.png)
 
 ### Overall performance
 
-![Overall performance](overall_performance.png)
+![Overall performance](4_overall_performance.png)
 
+### Matrix 1024 x 256
+
+![Matrix 1024 x 256](1.png)
