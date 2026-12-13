@@ -15,7 +15,7 @@
 
 ### Warp-level speedup
 
-![Warp-level speedup](3_warp_speedup.png)
+![Warp_level speedup](3_warp_level_speedup.png)
 
 ### Overall performance
 
