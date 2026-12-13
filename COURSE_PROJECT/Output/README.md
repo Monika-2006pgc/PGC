@@ -5,6 +5,14 @@
 
 ![Matrix 1024 x 256](1.png)
 
+### Matrix 2048 x 1024
+
+![Matrix 2048 x 1024](2.png)
+
+### Matrix 4096 x 4096
+
+![Matrix 4096 x 4096](3.png)
+
 ### Softmax comparison
 
 ![Softmax comparison](1_softmax_comparison.png)
