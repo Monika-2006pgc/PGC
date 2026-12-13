@@ -1,6 +1,10 @@
 # Output and Graphs 
 
 
+### Matrix 1024 x 256
+
+![Matrix 1024 x 256](1.png)
+
 ### Softmax comparison
 
 ![Softmax comparison](1_softmax_comparison.png)
@@ -17,6 +21,3 @@
 
 ![Overall performance](4_overall_performance.png)
 
-### Matrix 1024 x 256
-
-![Matrix 1024 x 256](1.png)
