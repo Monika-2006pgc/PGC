@@ -224,14 +224,3 @@ Keep the source files, CSV results, and graph image files in the repository. A R
 This project implements and compares two CUDA reduction techniques—Shared-Memory Reduction and Warp-Level Shuffle Reduction—for Softmax and LayerNorm. By testing different matrix dimensions and measuring execution time and numerical accuracy against CPU reference results, the project studies the performance trade-offs of the two approaches.
 
 ---
-
-## Project Status
-
-- [x] CPU reference for Softmax
-- [x] CPU reference for LayerNorm
-- [x] Shared-memory CUDA kernels
-- [x] Warp-level shuffle CUDA kernels
-- [x] Benchmark and correctness test execution
-- [ ] Add final measured benchmark table from `results/performance.csv`
-- [ ] Verify that all graph files referenced above are committed to GitHub
-- [ ] Add exact build and run commands from the repository
