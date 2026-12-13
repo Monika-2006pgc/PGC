@@ -486,29 +486,32 @@ Record the actual values from your execution screenshots. Timing values may vary
 
 The following screenshots document the CUDA environment, source code, compilation, and successful execution of Experiment 5.
 
-### 12.1 NVIDIA GPU Verification
 
-NVIDIA GPU Verification
+**NVIDIA GPU Verification.png**
 
-### 12.2 CUDA Toolkit Verification
+![NVIDIA GPU Verification.png](1.png)
 
-CUDA Toolkit Version
+**CUDA Toolkit Verification.png**
 
-### 12.3 CUDA Source Code
+![CUDA Toolkit Verification.png](2.png)
 
-Neural Network CUDA Source Code
+**CUDA Source Code.png**
 
-### 12.4 Program Compilation
+![CUDA Source Code.png](3.png)
 
-CUDA Compilation
+**Program Compilation.png**
 
-### 12.5 First Execution
+![Program Compilation.png](4.png)
 
-First Execution
+**First Execution.png**
 
-### 12.6 Second Execution
+![First Execution.png](5.png)
 
-Second Execution
+**Second Execution.png**
+
+![Second Execution.png](6.png)
+
+
 
 ## 13. Precautions
 
