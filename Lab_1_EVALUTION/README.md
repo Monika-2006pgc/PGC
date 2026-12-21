@@ -57,8 +57,8 @@ The experiment was evaluated using the following dataset sizes:
 - 300,000 values
 - 400,000 values
 
-## 5. Project Structure
-
+5. Project Structure
+ ```
 Eval-OpenMP-Parallel-Max-Min/
 │
 ├── README.md
@@ -87,6 +87,7 @@ Eval-OpenMP-Parallel-Max-Min/
     ├── speedup_vs_threads.png
     └── efficiency_vs_threads.png
 
+ ```
 ## 6. Execution
 
 ### 6.1 Compile OpenMP Program
