@@ -60,45 +60,31 @@ The experiment was evaluated using the following dataset sizes:
 ## 5. Project Structure
 
 Eval-OpenMP-Parallel-Max-Min/
-
+│
 ├── README.md
-
+│
 ├── generate_data.c
-
 ├── generate_data
-
 ├── generate_graphs.py
-
 ├── max_min_openmp
-
 ├── max_min_sequential
-
+│
 ├── data/
-
 │   └── data.txt
-
+│
 ├── src/
-
 │   ├── max_min_openmp.c
-
 │   └── max_min_sequential.c
-
+│
 ├── results/
-
 │   ├── results.csv
-
 │   └── results.txt
-
+│
 └── graphs/
-
     ├── execution_time_vs_threads.png
-
     ├── execution_time_vs_dataset_size.png
-
     ├── threads_vs_dataset_size.png
-
     ├── speedup_vs_threads.png
-
     └── efficiency_vs_threads.png
 
 ## 6. Execution
