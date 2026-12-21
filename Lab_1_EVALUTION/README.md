@@ -155,11 +155,7 @@ Efficiency = (Speedup / Number of Threads) × 100
 
 ### Execution Time vs Threads
 
-![Execution Time vs Threads](1.png)
-
-### Execution Time vs Dataset Size
-
-![Execution Time vs Dataset Size](2.png)
+![Execution Time vs Threads](2.png)
 
 ### Threads vs Dataset Size
 
