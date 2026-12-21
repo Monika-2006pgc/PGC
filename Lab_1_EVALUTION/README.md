@@ -153,13 +153,25 @@ Efficiency = (Speedup / Number of Threads) × 100
 
 9. PERFORMANCE GRAPHS
 
-| Section | Graph Name | Description | Graph File |
-|---|---|---|---|
-| 9.1 | Execution Time vs Threads | Shows the variation in OpenMP execution time with the number of threads. | execution_time_vs_threads.png |
-| 9.2 | Execution Time vs Dataset Size | Shows the variation in execution time as dataset size increases. | execution_time_vs_dataset_size.png |
-| 9.3 | Threads vs Dataset Size | Shows the thread count used for different dataset sizes. | threads_vs_dataset_size.png |
-| 9.4 | Speedup vs Threads | Shows the measured speedup for different thread counts. | speedup_vs_threads.png |
-| 9.5 | Efficiency vs Threads | Shows the measured parallel efficiency for different thread counts. | efficiency_vs_threads.png |
+### Execution Time vs Threads
+
+![Execution Time vs Threads](1.png)
+
+### Execution Time vs Dataset Size
+
+![Execution Time vs Dataset Size](2.png)
+
+### Threads vs Dataset Size
+
+![Threads vs Dataset Size](3.png)
+
+### Speedup vs Threads
+
+![Speedup vs Threads](4.png)
+
+### Efficiency vs Threads
+
+![Efficiency vs Threads](5.png)
 
 10. RESULTS AT A GLANCE
 
